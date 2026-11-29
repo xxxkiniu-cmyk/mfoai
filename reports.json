@@ -1775,5 +1775,27 @@
         "data": "📰 Wiadomości świat:\n• Argentina's bid to stop Falkland Islands oil drilling rejected\n• Two staff killed in Israeli strike on Gaza medical clinic, MSF says\n• Afghanistan explosion kills 10 students and injures more than 100, official says\n• Spanish PM and rivals rally supporters in final pitch for votes\n• OpenAI counter-sues Apple over alleged theft of trade secrets\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Argentyna przegrała wniosek o zatrzymanie eksploatacji ropy naftowej na Wyspach Falklandzkich, co pogłębia napięcia w regionie.\n*   W Gazie doszło do izraelskiego ataku na klinikę medyczną MSF, w wyniku którego zginęło dwóch pracowników, a wielu zostało rannych.\n*   W Afganistanie wybuch bomby zabił 10 studentów, a ponad 100 zostało rannych, według oficjalnych źródeł.\n*   W Hiszpanii premier i jego konkurenci zintensyfikowali kampanię wyborczą, starając się przekonać wyborców do głosowania na ich listy.\n\n**Okazja dla MFO folie:**\n\n**Wezwanie do działania:** MFO folie może uruchomić kampanię informacyjną podnoszącą świadomość o konsekwencjach konfliktów w regionach takich jak Gaza i Afganistan, podkreślając potrzebę pomocy humanitarnej i wsparcia dla ofiar. Mogą oferować transparentne i trwałe rozwiązania dla budowy infrastruktury, wykorzystując folię jako materiał budowlany, co przyczyni się do odbudowy i stabilizacji tych krajów.\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-11-29 12:46:45",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Małe postępy każdego dnia sumują się w wielki sukces.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: -1.9°C (odczuwalna: -8.6°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4673 PLN', 'USD': '4.0754 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Israeli leadership rivals hold talks to break election deadlock\n• 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war\n• Spaniards vote in general election with PM Sanchez in tight race\n• Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty\n• Google halts 'illegal construction' of Belgian AI data centre\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Izraelu liderzy konkurencyjnych partii prowadzą rozmowy w celu przezwyciężenia impasu wyborczego i ustalenia rządu. W Kolumbii rozpoczyna się proces sądowy dotyczący zabójstwa byłego prezydenta, który ma przywrócić wspomnienia o brutalnej wojnie narkotykowej. Hiszpania wybrała w wyborach generalnych nowego premiera, w bardzo zaciętej rywalizacji. W Tajwanie, opozycja pokonała krytyka Pekinu i zdobyła urząd burmistrza stolicy.\n\n**Okazja dla MFO folie:**\n\n**Wezwanie do działania:**  \"Zaniechaj używania jednorazowych rozwiązań! Wybierz MFO folie – ekologiczne i wielokrotnego użytku, które pomogą Ci zmniejszyć swój ślad węglowy i chronić środowisko. Zamów już dziś i dołącz do naszej misji ochrony planety!\"\n"
+      }
+    }
   }
 ]
