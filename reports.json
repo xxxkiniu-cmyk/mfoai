@@ -1797,5 +1797,27 @@
         "data": "📰 Wiadomości świat:\n• Israeli leadership rivals hold talks to break election deadlock\n• 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war\n• Spaniards vote in general election with PM Sanchez in tight race\n• Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty\n• Google halts 'illegal construction' of Belgian AI data centre\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Izraelu liderzy konkurencyjnych partii prowadzą rozmowy w celu przezwyciężenia impasu wyborczego i ustalenia rządu. W Kolumbii rozpoczyna się proces sądowy dotyczący zabójstwa byłego prezydenta, który ma przywrócić wspomnienia o brutalnej wojnie narkotykowej. Hiszpania wybrała w wyborach generalnych nowego premiera, w bardzo zaciętej rywalizacji. W Tajwanie, opozycja pokonała krytyka Pekinu i zdobyła urząd burmistrza stolicy.\n\n**Okazja dla MFO folie:**\n\n**Wezwanie do działania:**  \"Zaniechaj używania jednorazowych rozwiązań! Wybierz MFO folie – ekologiczne i wielokrotnego użytku, które pomogą Ci zmniejszyć swój ślad węglowy i chronić środowisko. Zamów już dziś i dołącz do naszej misji ochrony planety!\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-11-30 14:42:32",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Nie musisz być wielki, żeby zacząć, ale musisz zacząć, żeby być wielkim.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: -0.0°C (odczuwalna: -4.3°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4732 PLN', 'USD': '4.1031 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Pregnant inmate who took police vehicle recaptured in New Mexico\n• Kim Jong Un to visit China, says state media\n• Modi revives bill to dramatically redraw India's political map\n• More than 100 aftershocks so far recorded after Los Angeles earthquake\n• Chile arrests 14 French athletes for allegedly desecrating archaeological site\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie nagłówków BBC w 4 zdaniach:\n\n1.  W Nowym Meksyku odzyskano ciążową więźniarką, która uciekła, zabierając ze sobą policyjny pojazd.\n2.  Według oficjalnych komunikatów, przywódca Korei Północnej, Kim Jong Un, planuje wizytę w Chinach.\n3.  Indyjski premier Narendra Modi ponownie przedstawił projekt ustawy, który ma radykalnie zmienić mapę polityczną Indii.\n4.  Po trzęsieniu ziemi w Los Angeles odnotowano ponad 100 silnych wstrząsów.\n\n**Okazja dla MFO folie - Wezwanie do działania:**\n\n**Wzywamy do wsparcia ofiar trzęsienia ziemi w Los Angeles!** MFO folie może dostarczyć niezbędne środki pierwszej pomocy, koce, żywność i wodę do najbardziej dotkniętych obszarów, aby pomóc ludziom w powrocie do normalnego życia po tym traumatycznym wydarzeniu. Możesz pomóc, donating na nasze konto [tutaj link do konta] i wspierając naszą misję humanitarną.\n"
+      }
+    }
   }
 ]
