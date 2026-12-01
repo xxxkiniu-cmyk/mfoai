@@ -1819,5 +1819,27 @@
         "data": "📰 Wiadomości świat:\n• Pregnant inmate who took police vehicle recaptured in New Mexico\n• Kim Jong Un to visit China, says state media\n• Modi revives bill to dramatically redraw India's political map\n• More than 100 aftershocks so far recorded after Los Angeles earthquake\n• Chile arrests 14 French athletes for allegedly desecrating archaeological site\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie nagłówków BBC w 4 zdaniach:\n\n1.  W Nowym Meksyku odzyskano ciążową więźniarką, która uciekła, zabierając ze sobą policyjny pojazd.\n2.  Według oficjalnych komunikatów, przywódca Korei Północnej, Kim Jong Un, planuje wizytę w Chinach.\n3.  Indyjski premier Narendra Modi ponownie przedstawił projekt ustawy, który ma radykalnie zmienić mapę polityczną Indii.\n4.  Po trzęsieniu ziemi w Los Angeles odnotowano ponad 100 silnych wstrząsów.\n\n**Okazja dla MFO folie - Wezwanie do działania:**\n\n**Wzywamy do wsparcia ofiar trzęsienia ziemi w Los Angeles!** MFO folie może dostarczyć niezbędne środki pierwszej pomocy, koce, żywność i wodę do najbardziej dotkniętych obszarów, aby pomóc ludziom w powrocie do normalnego życia po tym traumatycznym wydarzeniu. Możesz pomóc, donating na nasze konto [tutaj link do konta] i wspierając naszą misję humanitarną.\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-01 22:02:36",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Małe postępy każdego dnia sumują się w wielki sukces.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: -0.1°C (odczuwalna: -5.0°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4522 PLN', 'USD': '4.0779 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy\n• Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'\n• China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit\n• Modi government's bills to expand parliament clear first hurdle\n• Spain's vote-winner vows to govern but not cling to power at all costs\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Jensen Huang, dyrektor generalny Nvidia, zaprzeczył, że przekazał tajne informacje chińskiemu szpiegowi podczas przesłuchań w Kongresie USA.\n*   W Izraelu doszło do podpalenia kościołów na Zachodnim Brzegu, co spotkało się z potępieniem Amerykańskiego Wysła, który nazwał to \"obrzydliwymi aktami\".\n*   Chiński prezydent Xi Jinping zapewnił Kim Jong-una o solidnym wsparciu podczas pierwszego dnia wizyty północnokoreańskiego przywódcy w Chinach.\n*   Indyjski rządowi udało się przejść pierwsze etapu legislacyjne w sprawie rozszerzenia parlamentu.\n*   W Hiszpanii kandydat na premiera obiecał rządzić, ale nie dążyć do utrzymania władzy kosztem wszystkiego.\n\n**Możliwa okazja dla MFO folie:**\n\n**Wezwanie do działania:**  \"MFO folie, jako lider w dziedzinie zrównoważonego rozwoju i ochrony środowiska, oferuje rozwiązania do ekologicznej produkcji i dystrybucji materiałów budowlanych, redukując ślad węglowy i wspierając budownictwo o niskim wpływie na środowisko.  **Dołącz do nas w kampanii 'Buduj Zrównoważoną Przyszłość' i zainwestuj w ekologiczne folie -  Dowiedz się więcej i zamów już dziś na [link do strony]!**\" \n\n(To wezwanie do działania łączy się z nagłówkiem o rozszerzaniu parlamentu, sugerując potrzebę inwestycji w infrastrukturę i budownictwo, które może być bardziej zrównoważone).\n"
+      }
+    }
   }
 ]
