@@ -1863,5 +1863,27 @@
         "data": "📰 Wiadomości świat:\n• Rubio warns Ukraine war risks spreading into other countries\n• German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say\n• South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town\n• US considering new Arctic strategy that would push allies to ramp up security spending\n• Confusion as hundreds feared dead in boat incident off Mauritania\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  Donald Trump ostrzega przed ryzykiem rozprzestrzeniania się konfliktów w Ukrainie na inne kraje, co budzi obawy o eskalację wojny.\n2.  Ambasada Niemiec w Kijowie została uszkodzona w wyniku ataków rosyjskich, w których zginęło 25 osób, potwierdzili urzędnicy.\n3.  W Południowej Afryce policja prowadzi dochodzenie w sprawie oszustw w zakładzie pogrzebowym, gdzie znaleziono 122 zwłoki.\n4.  Stany Zjednoczone rozważają nową strategię dla Arktyki, która zakłada zwiększenie wydatków na bezpieczeństwo przez sojuszników.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\nMFO (Międzynarodowa Organizacja Mongolistów i Folia) mogłoby wykorzystać te wydarzenia do promowania edukacji i świadomości na temat skutków konfliktów i potrzebnego wsparcia dla ofiar tragedii. **Wezwanie do działania:** \"W obliczu globalnych napięć i tragedii, MFO folie zachęca do wsparcia organizacji humanitarnych pracujących w regionach dotkniętych wojną i katastrofami, oraz do edukacji na temat konsekwencji konfliktów i znaczenia pokoju.\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-04 04:53:35",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Dyscyplina to most między celami a ich osiągnięciem.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 2.7°C (odczuwalna: -0.4°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4418 PLN', 'USD': '4.1002 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\n• Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder\n• US 'concerned' by reported plans to fund BBC with streaming service fee\n• Exiled opposition leader Edmundo González returns to Venezuela\n• Carney abandons 2030 climate target as his major projects bill advances\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   W amerykańskim Kongresie doszło do ostrej komisji Senatu, podczas której Jensen Huang, szef Nvidia, ujawnił, że jego firmy AI chipsy były nielegalnie smuglowane do Chin.\n*   W Chinach znaleziono ciało influencerki Abby Choi, a jej były mąż i szwagier zostali oskarżeni o jej zamordowanie.\n*   Stany Zjednoczone wyraziły zaniepokojenie informacjami o planach finansowania BBC z opłat poborowych od usług streamingowych.\n*   Wenezuelski opozycyjny przywódca Edmundo González powrócił do swojego kraju po wygnaniu, co sugeruje zmiany polityczne.\n\n**Możliwa okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"Chcesz wiedzieć, jak Twoja firma może zabezpieczyć się przed nielegalnym smuglowaniem technologii i chronić swoje inwestycje? Skontaktuj się z MFO Folie, aby dowiedzieć się więcej o naszych kompleksowych rozwiązaniach w zakresie bezpieczeństwa i kontroli dostaw.\""
+      }
+    }
   }
 ]
