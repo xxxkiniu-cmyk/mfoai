@@ -1885,5 +1885,27 @@
         "data": "📰 Wiadomości świat:\n• Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\n• Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder\n• US 'concerned' by reported plans to fund BBC with streaming service fee\n• Exiled opposition leader Edmundo González returns to Venezuela\n• Carney abandons 2030 climate target as his major projects bill advances\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   W amerykańskim Kongresie doszło do ostrej komisji Senatu, podczas której Jensen Huang, szef Nvidia, ujawnił, że jego firmy AI chipsy były nielegalnie smuglowane do Chin.\n*   W Chinach znaleziono ciało influencerki Abby Choi, a jej były mąż i szwagier zostali oskarżeni o jej zamordowanie.\n*   Stany Zjednoczone wyraziły zaniepokojenie informacjami o planach finansowania BBC z opłat poborowych od usług streamingowych.\n*   Wenezuelski opozycyjny przywódca Edmundo González powrócił do swojego kraju po wygnaniu, co sugeruje zmiany polityczne.\n\n**Możliwa okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"Chcesz wiedzieć, jak Twoja firma może zabezpieczyć się przed nielegalnym smuglowaniem technologii i chronić swoje inwestycje? Skontaktuj się z MFO Folie, aby dowiedzieć się więcej o naszych kompleksowych rozwiązaniach w zakresie bezpieczeństwa i kontroli dostaw.\""
       }
     }
+  },
+  {
+    "timestamp": "2026-12-05 12:46:42",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Małe postępy każdego dnia sumują się w wielki sukces.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 1.7°C (odczuwalna: -1.9°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4490 PLN', 'USD': '4.1175 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Pilot rescued after US fighter jet downed in Strait of Hormuz\n• Five killed and foreign hostages seized in militant attack on Pakistan mine\n• From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?\n• Highway tunnel fire in China kills 26, state media reports\n• Ex-Trump adviser John Bolton jailed for mishandling classified material\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   W Zatoce Ormuz amerykański myśliwiec został zestrzelony, a pilot został uratowany, co wskazuje na napiętą sytuację geopolityczną w regionie.\n*   W Pakistanie doszło do ataku militancyjnego na kopalnię, w wyniku którego zginęło pięć osób, a porwani zostali również obcokrajowcy.\n*   Donald Trump ponownie wzbudza zainteresowanie mediów, tym razem z powodu jego nowego doradcy, Mike'a Waltz'a, który objął stanowisko szefa mówca Białego Domu.\n*   W Chinach doszło do tragicznego pożaru w tunelu autostradowym, w wyniku którego zginęło 26 osób, a media państwowe raportują o dochodzeniu.\n\n**Okazja dla MFO folii: (Wezwanie do działania)**\n\n**Nagłówek:** \"Highway tunnel fire in China kills 26, state media reports\"\n\n**Wezwanie do działania:** \"W obliczu tragedii w tunelu w Chinach, MFO folii oferuje szybką i niezawodną ochronę przed pożarami i uszkodzeniami konstrukcji. Zainwestuj w nasze folie termoizolacyjne i antypożarowe, aby zapewnić bezpieczeństwo infrastruktury i chronić ludzi przed podobnymi katastrofami. **Skontaktuj się z nami już dziś, aby uzyskać darmową konsultację i ofertę!**\"\n"
+      }
+    }
   }
 ]
