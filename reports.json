@@ -1907,5 +1907,27 @@
         "data": "📰 Wiadomości świat:\n• Pilot rescued after US fighter jet downed in Strait of Hormuz\n• Five killed and foreign hostages seized in militant attack on Pakistan mine\n• From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?\n• Highway tunnel fire in China kills 26, state media reports\n• Ex-Trump adviser John Bolton jailed for mishandling classified material\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   W Zatoce Ormuz amerykański myśliwiec został zestrzelony, a pilot został uratowany, co wskazuje na napiętą sytuację geopolityczną w regionie.\n*   W Pakistanie doszło do ataku militancyjnego na kopalnię, w wyniku którego zginęło pięć osób, a porwani zostali również obcokrajowcy.\n*   Donald Trump ponownie wzbudza zainteresowanie mediów, tym razem z powodu jego nowego doradcy, Mike'a Waltz'a, który objął stanowisko szefa mówca Białego Domu.\n*   W Chinach doszło do tragicznego pożaru w tunelu autostradowym, w wyniku którego zginęło 26 osób, a media państwowe raportują o dochodzeniu.\n\n**Okazja dla MFO folii: (Wezwanie do działania)**\n\n**Nagłówek:** \"Highway tunnel fire in China kills 26, state media reports\"\n\n**Wezwanie do działania:** \"W obliczu tragedii w tunelu w Chinach, MFO folii oferuje szybką i niezawodną ochronę przed pożarami i uszkodzeniami konstrukcji. Zainwestuj w nasze folie termoizolacyjne i antypożarowe, aby zapewnić bezpieczeństwo infrastruktury i chronić ludzi przed podobnymi katastrofami. **Skontaktuj się z nami już dziś, aby uzyskać darmową konsultację i ofertę!**\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-06 12:44:18",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: -1.4°C (odczuwalna: -5.5°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4490 PLN', 'USD': '4.1175 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Crowds gather on Bondi Beach to mark anniversary of mass shooting\n• Hamas military chief killed in overnight Gaza strike\n• US military executes Fort Hood attacker by firing squad\n• Surfer dies in shark attack in eastern Australia\n• Luigi Mangione's lawyers ask for 25-year maximum prison sentence\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Na Bondi Beach w Australii zgromadziły się tłumy, aby uczcić rocznicę tragicznego zamachu, który zabił wielu ludzi.\n*   Został zabity szef wojskowy Hamasu w wyniku ataku w Strefie Gazy w nocy.\n*   Amerykańskie wojsko dokonało egzekucji powstrzymanego zamachowca w Fort Hood, używając strzelby.\n*   W Australii na wschodzie, surfer zginął w ataku rekinów.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\n**Sytuacja:**  Tragiczne wydarzenia, takie jak atak rekinów na surfera, a także zamach w Fort Hood, podkreślają potrzebę bezpieczeństwa i przygotowania na nieprzewidywalne sytuacje.  W przypadku podobnych wydarzeń, użycie folii MFO (np. do zabezpieczenia plaż, budowy tymczasowych schronów) może zapewnić szybką pomoc i ochronę.\n\n**Wezwanie do działania:** \"Zadbaj o bezpieczeństwo!  Wspieraj MFO w zakupie i dystrybucji folii MFO do zabezpieczenia miejsc zagrożonych i zapewnienia szybkiej pomocy w sytuacjach kryzysowych.  Dzięki MFO foliam możesz szybko reagować na niebezpieczeństwo i chronić siebie i innych.\"\n"
+      }
+    }
   }
 ]
