@@ -1929,5 +1929,27 @@
         "data": "📰 Wiadomości świat:\n• Crowds gather on Bondi Beach to mark anniversary of mass shooting\n• Hamas military chief killed in overnight Gaza strike\n• US military executes Fort Hood attacker by firing squad\n• Surfer dies in shark attack in eastern Australia\n• Luigi Mangione's lawyers ask for 25-year maximum prison sentence\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Na Bondi Beach w Australii zgromadziły się tłumy, aby uczcić rocznicę tragicznego zamachu, który zabił wielu ludzi.\n*   Został zabity szef wojskowy Hamasu w wyniku ataku w Strefie Gazy w nocy.\n*   Amerykańskie wojsko dokonało egzekucji powstrzymanego zamachowca w Fort Hood, używając strzelby.\n*   W Australii na wschodzie, surfer zginął w ataku rekinów.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\n**Sytuacja:**  Tragiczne wydarzenia, takie jak atak rekinów na surfera, a także zamach w Fort Hood, podkreślają potrzebę bezpieczeństwa i przygotowania na nieprzewidywalne sytuacje.  W przypadku podobnych wydarzeń, użycie folii MFO (np. do zabezpieczenia plaż, budowy tymczasowych schronów) może zapewnić szybką pomoc i ochronę.\n\n**Wezwanie do działania:** \"Zadbaj o bezpieczeństwo!  Wspieraj MFO w zakupie i dystrybucji folii MFO do zabezpieczenia miejsc zagrożonych i zapewnienia szybkiej pomocy w sytuacjach kryzysowych.  Dzięki MFO foliam możesz szybko reagować na niebezpieczeństwo i chronić siebie i innych.\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-07 14:26:32",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Dyscyplina to most między celami a ich osiągnięciem.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 1.2°C (odczuwalna: -3.4°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4395 PLN', 'USD': '4.0919 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM\n• Fighter jet downed near Hormuz was 'friendly fire' incident, US military says\n• OpenAI boss says US government wants closer ties with AI firms over security risks\n• Search for MH370 plane which vanished 12 years ago resumes as families cling to hope\n• Elon Musk's Tesla and SpaceX call off talks over mega-merger\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nIzrael zbliża się do ważnego głosowania, które może doprowadzić do obalenia premiera Benjamina Netanjahu, a partia Eisenkot negocjuje powiększenie koalicji w celu zmiany wyniku wyborów. W Iranie incydent z wpadnięciem do walki toczył się o \"błąd przywspółpracujący\" - prawdopodobnie nieudany atak z użyciem samolotu bojowego. OpenAI, lider OpenAI, twierdzi, że rząd USA chce ściślejszej współpracy z firmami zajmującymi się sztuczną inteligencją w kwestii potencjalnych zagrożeń. Wciąż trwają poszukiwania zaginionego samolotu Malaysia Airlines MH370, który zniknął 12 lat temu, co daje nadzieję rodzinom ofiar.\n\n**Możliwa okazja dla MFO folie:**\n\n**Wezwanie do działania:**  MFO folie może zaoferować **bezpieczne, niezależne rozwiązania kryzysowe i logistyczne** dla rodzin poszukujących MH370.  Można zaproponować wsparcie w organizacji i koordynacji poszukiwań, zapewniając dostęp do specjalistycznego sprzętu i personelu, co pomoże rodzinom utrzymać nadzieję i dążyć do odpowiedzi na pytanie o losy samolotu.  **Slogan:** \"Pomóżmy rodzinom MH370 odzyskać nadzieję - MFO folie - Bezpieczeństwo i wsparcie w kryzysach.\"\n"
+      }
+    }
   }
 ]
