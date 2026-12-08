@@ -1951,5 +1951,27 @@
         "data": "📰 Wiadomości świat:\n• Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM\n• Fighter jet downed near Hormuz was 'friendly fire' incident, US military says\n• OpenAI boss says US government wants closer ties with AI firms over security risks\n• Search for MH370 plane which vanished 12 years ago resumes as families cling to hope\n• Elon Musk's Tesla and SpaceX call off talks over mega-merger\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nIzrael zbliża się do ważnego głosowania, które może doprowadzić do obalenia premiera Benjamina Netanjahu, a partia Eisenkot negocjuje powiększenie koalicji w celu zmiany wyniku wyborów. W Iranie incydent z wpadnięciem do walki toczył się o \"błąd przywspółpracujący\" - prawdopodobnie nieudany atak z użyciem samolotu bojowego. OpenAI, lider OpenAI, twierdzi, że rząd USA chce ściślejszej współpracy z firmami zajmującymi się sztuczną inteligencją w kwestii potencjalnych zagrożeń. Wciąż trwają poszukiwania zaginionego samolotu Malaysia Airlines MH370, który zniknął 12 lat temu, co daje nadzieję rodzinom ofiar.\n\n**Możliwa okazja dla MFO folie:**\n\n**Wezwanie do działania:**  MFO folie może zaoferować **bezpieczne, niezależne rozwiązania kryzysowe i logistyczne** dla rodzin poszukujących MH370.  Można zaproponować wsparcie w organizacji i koordynacji poszukiwań, zapewniając dostęp do specjalistycznego sprzętu i personelu, co pomoże rodzinom utrzymać nadzieję i dążyć do odpowiedzi na pytanie o losy samolotu.  **Slogan:** \"Pomóżmy rodzinom MH370 odzyskać nadzieję - MFO folie - Bezpieczeństwo i wsparcie w kryzysach.\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-08 15:00:26",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 3.4°C (odczuwalna: -0.8°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4382 PLN', 'USD': '4.0913 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Far right takes power in German state for first time since World War Two\n• Two years after Assad, optimism gives way to realism in Syria\n• Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down\n• Nvidia made 'non-public' agreement with China, top lawyer tells Congress\n• Alexandria Ocasio-Cortez to run for Senate in 2028\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  W niemieckim kraju związkowym, po raz pierwszy od zakończenia II wojny światowej, do władzy doszła partia prawicowa, co budzi obawy o przyszłość demokracji w Europie.\n2.  Po dwóch latach rządów prezydenta Assada w Syrii, optymizm związany z pokojowym rozwiązaniem konfliktu ustępuje miejsca realistycznym oczekiwaniom.\n3.  Amerykański Pentagon rozważa wycofanie wojsk z Europy i zawieszenie pomocy dla Ukrainy w przypadku zamknięcia rządu USA, co może mieć poważne konsekwencje dla bezpieczeństwa w regionie.\n4.  Nvidia zawarła tajną umowę z Chinami, co ujawniono podczas przesłuchań w Kongresie, wzbudzając obawy o wpływ chińskiego rynku na firmę.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Trend:** Obawy o bezpieczeństwo i potencjalne przerwanie dostaw strategicznych (np. sprzętu wojskowego) w związku z konfliktem w Ukrainie i napięciami geopolitycznymi.\n\n**Wezwanie do działania:**  MFO folie mogą oferować **odporne na warunki atmosferyczne i ekstremalne opakowania zabezpieczające** sprzęt wojskowy i sprzęt używany w misjach humanitarnych, zapewniając jego niezawodne przechowywanie i transport w trudnych warunkach.  **Skontaktuj się z nami, aby dowiedzieć się, jak nasze folie mogą chronić Twoje strategiczne zasoby.** (Link do strony internetowej/kontakt).\n"
+      }
+    }
   }
 ]
