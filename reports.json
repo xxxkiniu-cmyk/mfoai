@@ -1973,5 +1973,27 @@
         "data": "📰 Wiadomości świat:\n• Far right takes power in German state for first time since World War Two\n• Two years after Assad, optimism gives way to realism in Syria\n• Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down\n• Nvidia made 'non-public' agreement with China, top lawyer tells Congress\n• Alexandria Ocasio-Cortez to run for Senate in 2028\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  W niemieckim kraju związkowym, po raz pierwszy od zakończenia II wojny światowej, do władzy doszła partia prawicowa, co budzi obawy o przyszłość demokracji w Europie.\n2.  Po dwóch latach rządów prezydenta Assada w Syrii, optymizm związany z pokojowym rozwiązaniem konfliktu ustępuje miejsca realistycznym oczekiwaniom.\n3.  Amerykański Pentagon rozważa wycofanie wojsk z Europy i zawieszenie pomocy dla Ukrainy w przypadku zamknięcia rządu USA, co może mieć poważne konsekwencje dla bezpieczeństwa w regionie.\n4.  Nvidia zawarła tajną umowę z Chinami, co ujawniono podczas przesłuchań w Kongresie, wzbudzając obawy o wpływ chińskiego rynku na firmę.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Trend:** Obawy o bezpieczeństwo i potencjalne przerwanie dostaw strategicznych (np. sprzętu wojskowego) w związku z konfliktem w Ukrainie i napięciami geopolitycznymi.\n\n**Wezwanie do działania:**  MFO folie mogą oferować **odporne na warunki atmosferyczne i ekstremalne opakowania zabezpieczające** sprzęt wojskowy i sprzęt używany w misjach humanitarnych, zapewniając jego niezawodne przechowywanie i transport w trudnych warunkach.  **Skontaktuj się z nami, aby dowiedzieć się, jak nasze folie mogą chronić Twoje strategiczne zasoby.** (Link do strony internetowej/kontakt).\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-09 17:29:44",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Dyscyplina to most między celami a ich osiągnięciem.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 1.1°C (odczuwalna: -2.4°C) | Opady: 0.1 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4513 PLN', 'USD': '4.0958 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party\n• Iran in public shutdown over flu outbreak and gas shortages\n• Germany's Merz heavily criticised as far-right AfD takes charge in eastern state\n• Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say\n• Anthropic tries to block Claude AI from being used to crack security systems\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nIzrael rozszerza koalicję rządową przed wyborami, zawiązując porozumienie z partią ultra-ortodoksyjną. Iran doświadcza ogólnokrajowego przestoju z powodu epidemii grypy i niedoboru gazu. W Niemczech lider partii CDU, Merz, jest mocno krytykowany, a prawicowa partia AfD zyskuje wpływy w wschodnim landzie.  Houthi wystrzelił pocisk w kierunku Riad, który uderzył w wieżowiec, powodując rannych.  Spółka Anthropic podejmuje działania, aby uniemożliwić wykorzystanie sztucznej inteligencji Claude do łamania zabezpieczeń systemów.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Problem:** Firmy i instytucje muszą chronić swoje systemy przed cyberatakami, w tym próbami wykorzystania AI do łamania zabezpieczeń.\n\n**Rozwiązanie:** MFO folie (np. folie ochronne na ekrany, folie zabezpieczające urządzenia) mogą zapewnić dodatkową warstwę ochrony przed manipulacją i uszkodzeniem, szczególnie w miejscach narażonych na cyberzagrożenia.\n\n**Wezwanie do działania:** \"Zabezpiecz swoje urządzenia przed cyberatakami! Wybierz MFO folie – niezawodną ochronę dla Twojej cyfrowej tożsamości.  Skontaktuj się z nami już dziś, aby dowiedzieć się więcej i zamówić folie ochronne dostosowane do Twoich potrzeb!\" (Link do strony internetowej MFO folie).\n"
+      }
+    }
   }
 ]
