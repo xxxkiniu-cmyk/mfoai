@@ -2017,5 +2017,27 @@
         "data": "📰 Wiadomości świat:\n• Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end\n• Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed\n• FBI Director Kash Patel made unannounced Russia visit, US confirms\n• New York City Mayor Mamdani apologised for response to subway attack, community leaders say\n• Data of 1.7 million passengers stolen in Singapore Changi airport hack\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosyjski prezydent Putin wyraził przekonanie, że zajęcie wschodniej Ukrainy jest \"nieuniknione\", a Rosjanie zastanawiają się nad terminem zakończenia wojny.  Przypadkiem \"prawdziwego życia programu Truman Show\" jest historia mężczyzny, który doświadczył gniewu i skrępowania po ujawnieniu, że jego życie było sztucznie konstruowane w programie telewizyjnym.  Amerykański dyrektor FBI, Kash Patel, niespodziewanie odwiedził Rosję, co potwierdziło amerykańskie służby.  W Nowym Jorku burmistrz Mamdani przeprosił za reakcję na atak w metrze, a liderzy społeczności wyrażają niezadowolenie.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Problem:**  W związku z kradzieżą danych pasażerów w Changi Airport, istnieje pilna potrzeba zapewnienia bezpieczeństwa danych i prywatności podróżnych.\n\n**Rozwiązanie:** MFO folie (np. foliowe zabezpieczenia danych) mogą być zastosowane do zabezpieczenia urządzeń elektronicznych i danych pasażerów w lotniskach, uniemożliwiając nieautoryzowany dostęp i kradzież informacji.\n\n**Wezwanie do działania:** \"Zabezpiecz swoje dane podróżne! Wybierz MFO folie - gwarancja bezpieczeństwa i spokoju podczas podróży. Skontaktuj się z nami już dziś, aby dowiedzieć się więcej i zamówić ochronę dla swojego urządzenia!\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-11 20:16:51",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Małe postępy każdego dnia sumują się w wielki sukces.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 1.6°C (odczuwalna: -3.3°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4788 PLN', 'USD': '4.1325 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'\n• Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on\n• Eritreans flee to the mountains as military call-up intensifies\n• Cyclone lashes Maldives after triggering floods in Sri Lanka\n• Children allowed to keep gold jewellery worth €28,000 found in German woods\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Ukrainie prezydent Zelenskyj potępił jako \"szalony\" atak rosyjski na autobus, a jednocześnie Donald Trump i Władimir Putin omawiali możliwość zawieszenia broni na święta Bożego Narodzenia. Donald Trump oficjalnie pogratulował nowemu izraelskiemu premierowi, podczas gdy Benjamin Netanjahu zapowiedział kontynuację działań militarnych. W Erytrayu sytuacja humanitarna się pogarsza, gdyż coraz więcej obywateli ucieka do gór w związku z intensyfikacją wezwań do służby wojskowej. Ponadto, silny cyklon uderzył w Maldivy, wywołując powodzie na Sri Lance.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\nBiorąc pod uwagę informacje o dzieciach znajdujących 28 000 euro w złocie w niemieckich lasach, MFO folie może oferować **wodoodporne i bezpieczne opakowania ochronne** do przechowywania i transportu wartościowych przedmiotów, takich jak biżuteria. **Wezwanie do działania:** \"Zadbaj o bezpieczeństwo cennych przedmiotów dzięki naszym wodoodpornym foliom ochronnym - idealnym rozwiązaniem dla rodzin i osób ceniących sobie bezpieczeństwo i trwałość. Zamów już dziś na [adres strony internetowej MFO]!\"\n"
+      }
+    }
   }
 ]
