@@ -2039,5 +2039,27 @@
         "data": "📰 Wiadomości świat:\n• Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'\n• Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on\n• Eritreans flee to the mountains as military call-up intensifies\n• Cyclone lashes Maldives after triggering floods in Sri Lanka\n• Children allowed to keep gold jewellery worth €28,000 found in German woods\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Ukrainie prezydent Zelenskyj potępił jako \"szalony\" atak rosyjski na autobus, a jednocześnie Donald Trump i Władimir Putin omawiali możliwość zawieszenia broni na święta Bożego Narodzenia. Donald Trump oficjalnie pogratulował nowemu izraelskiemu premierowi, podczas gdy Benjamin Netanjahu zapowiedział kontynuację działań militarnych. W Erytrayu sytuacja humanitarna się pogarsza, gdyż coraz więcej obywateli ucieka do gór w związku z intensyfikacją wezwań do służby wojskowej. Ponadto, silny cyklon uderzył w Maldivy, wywołując powodzie na Sri Lance.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\nBiorąc pod uwagę informacje o dzieciach znajdujących 28 000 euro w złocie w niemieckich lasach, MFO folie może oferować **wodoodporne i bezpieczne opakowania ochronne** do przechowywania i transportu wartościowych przedmiotów, takich jak biżuteria. **Wezwanie do działania:** \"Zadbaj o bezpieczeństwo cennych przedmiotów dzięki naszym wodoodpornym foliom ochronnym - idealnym rozwiązaniem dla rodzin i osób ceniących sobie bezpieczeństwo i trwałość. Zamów już dziś na [adres strony internetowej MFO]!\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-12 19:05:43",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 0.3°C (odczuwalna: -4.0°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4788 PLN', 'USD': '4.1325 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• 'It's a catastrophe': Moment blast rips through Serbia explosives factory\n• Serbia explosion survivors describe waking to screams and blasts rocking homes\n• Belgium's prime minister resigns after failed budget negotiations\n• Gaza doctors save baby delivered from mother killed in Israeli air strike\n• Ex-Catalan president renews independence call after returning to Spain from exile\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nSerbia pogrążyła się w chaosie po eksplozji w fabryce materiałów wybuchowych, która wywołała śmierć i ranni, a ocaleni opisują przerażające sceny wstrząsające ich domami. W Belgii premier zrezygnował po niepowodzeniu negocjacji budżetowych, co doprowadziło do napięć politycznych. W Gazie lekarze dokonywali niezwykłej operacji, ratując niemowlę urodzone od matki zginęły w wyniku ostrzału izraelskiego.  Ponadto, były prezydent Katalonii powrócił do Hiszpanii i ponownie zażądał niepodległości, co znowu podgrzewa sytuację w regionie.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\nMFO folie może wykorzystać sytuację w Serbii (zniszczenia, potrzeba pomocy humanitarnej) do uruchomienia kampanii informacyjnej o **bezpiecznym i efektywnym przechowywaniu i transporcie materiałów wrażliwych na temperaturę**, np. leków, szczepionek czy żywności. **Wezwanie do działania:** Zachęcenie do wsparcia MFO folie poprzez donacje, które pozwolą na zakup specjalistycznych materiałów i wsparcie organizacji humanitarnych w zniszczonych obszarach. Można to przedstawić jako: \"Pomóż nam zabezpieczyć pomoc dla ofiar katastrofy w Serbii - zaopatrzmy transport w bezpieczne i trwałe MFO folie!\".\n"
+      }
+    }
   }
 ]
