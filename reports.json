@@ -2083,5 +2083,27 @@
         "data": "📰 Wiadomości świat:\n• Smoke rises from site of Serbia blast as cause remains unclear\n• What we know about the deadly Serbia factory blast\n• Republicans win last two House seats of midterms following Louisiana runoffs\n• Canada and India will cut or eliminate most bilateral tariffs, Carney says\n• Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US \n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Serbii doszło do eksplozji na terenie fabryki, przyczyny której na razie nie są znane, a dym wciąż się unosi. Dalsze informacje na temat śmiertelnego wybuchu fabryki w Serbii wskazują na poważne obrażenia i wciąż trwające dochodzenie. W Stanach Zjednoczonych Republikanie wygrali ostatnie dwa okręgi w Luizjanie, co zapewni im większością w Izbie Reprezentantów.  Ponadto, Kanada i Indie ogłosiły plan redukcji lub wyeliminowania większości taryf bilateralnych, co ma na celu wsparcie handlu między nimi.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\nW kontekście eksplozji fabryki w Serbii, MFO folie mogłoby wykorzystać sytuację, oferując **odporne na wysoką temperaturę i uszkodzenia folie ochronne do zabezpieczenia terenu, transportu i sprzętu medycznego.** Wezwanie do działania: **\"Zabezpieczaj miejsca zdarzeń i ratuj życie - skontaktuj się z MFO folie, aby dowiedzieć się, jak nasze specjalistyczne folie mogą pomóc w minimalizacji ryzyka i zapewnieniu bezpieczeństwa.\"**\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-14 20:12:05",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: -2.2°C (odczuwalna: -6.3°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4621 PLN', 'USD': '4.1458 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'\n• China earthquake kills 61 as rescuers search for survivors in freezing weather\n• Israel's new cabinet approves inquiry into 7 October 2023 attack\n• In the absence of answers, rumours swirl over deadly Serbian explosion\n• Russia confirms Christmas and New Year ceasefires in Ukraine\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosyjski prezydent Putin podczas spotkania z G20 zaprzeczył, że działania w Ukrainie to inwazja, podczas gdy burmistrz Londynu, Burnham, domagał się natychmiastowego zakończenia działań wojennych.  W Chinach nawiedziła potężna trzęsienie ziemi, które pochłonęło życie 61 osób, a ratownicy walczą z trudami mroźnej pogody, by odnaleźć ocalałych. Izraelski rząd uruchomił dochodzenie w sprawie ataku z 7 października 2023 roku. W Serbii trwa śledztwo w sprawie eksplozji, która doprowadziła do tragicznych ofiar, a brak oficjalnych odpowiedzi generuje spekulacje.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\nMFO folie mogłoby wykorzystać te wydarzenia, szczególnie trzęsienie w Chinach i konflikt w Ukrainie, do podjęcia akcji humanitarnych. **Wezwanie do działania:**  \"W obliczu tragedii w Chinach i trwającego konfliktu w Ukrainie, MFO folie zachęca do przekazania wsparcia i zasobów pomocowym organizacjom działającym na miejscu. Każda pomoc, nawet niewielka, może uratować życie i pomóc w odbudowie.\"\n"
+      }
+    }
   }
 ]
