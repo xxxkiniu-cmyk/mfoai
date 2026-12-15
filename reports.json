@@ -2105,5 +2105,27 @@
         "data": "📰 Wiadomości świat:\n• Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'\n• China earthquake kills 61 as rescuers search for survivors in freezing weather\n• Israel's new cabinet approves inquiry into 7 October 2023 attack\n• In the absence of answers, rumours swirl over deadly Serbian explosion\n• Russia confirms Christmas and New Year ceasefires in Ukraine\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosyjski prezydent Putin podczas spotkania z G20 zaprzeczył, że działania w Ukrainie to inwazja, podczas gdy burmistrz Londynu, Burnham, domagał się natychmiastowego zakończenia działań wojennych.  W Chinach nawiedziła potężna trzęsienie ziemi, które pochłonęło życie 61 osób, a ratownicy walczą z trudami mroźnej pogody, by odnaleźć ocalałych. Izraelski rząd uruchomił dochodzenie w sprawie ataku z 7 października 2023 roku. W Serbii trwa śledztwo w sprawie eksplozji, która doprowadziła do tragicznych ofiar, a brak oficjalnych odpowiedzi generuje spekulacje.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\nMFO folie mogłoby wykorzystać te wydarzenia, szczególnie trzęsienie w Chinach i konflikt w Ukrainie, do podjęcia akcji humanitarnych. **Wezwanie do działania:**  \"W obliczu tragedii w Chinach i trwającego konfliktu w Ukrainie, MFO folie zachęca do przekazania wsparcia i zasobów pomocowym organizacjom działającym na miejscu. Każda pomoc, nawet niewielka, może uratować życie i pomóc w odbudowie.\"\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-15 23:56:13",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Każdy dzień to nowa szansa na zbudowanie czegoś wielkiego.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 5.6°C (odczuwalna: 2.9°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4595 PLN', 'USD': '4.1515 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Russia and Ukraine begin largest prisoner exchange of the war\n• Trump agrees to answer questions under oath in BBC defamation lawsuit \n• Oklahoma town reels after police force quits following violent traffic stop\n• AfD premier plans office to organise 'remigration' from eastern German state\n• Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  Rosja i Ukraina zawarły największą dotychczas wymianę jeńców w trakcie trwającej wojny, co stanowi istotny krok w kierunku zmniejszenia liczby osób przetrzymywanych w niewoli.\n2.  Donald Trump zgodził się zeznawać pod przysięgą w sprawie pozwu o zniesławienie przeciwko BBC, co może wpłynąć na przebieg procesu sądowego.\n3.  W Oklahomie miasto zmaga się z kryzysem po tym, jak cała policja złożyła dymisję w związku z kontrowersyjnym zatrzymaniem, co budzi poważne obawy o bezpieczeństwo.\n4.  Dostęp do obrazu Leonarda da Vinci „Ostatniej Wieczerzy” stanie się łatwiejszy, ale jednocześnie kosztowniejszy, ze względu na planowaną restaurację i zabezpieczenia.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**\"MFO Folie - Ochrona Sztuki na Nowo\"**\n\n*   **Problem:**  Zwiększający się koszt restauracji i zabezpieczenia dzieł sztuki, takich jak „Ostatnia Wieczerza”, wymaga trwałych i skutecznych rozwiązań ochronnych.\n*   **Rozwiązanie:** MFO folie oferuje specjalne folie ochronne, które zapewniają ochronę przed uszkodzeniami, wilgocią, promieniowaniem UV i innymi czynnikami, minimalizując potrzebę kosztownych i czasochłonnych restauracji.\n*   **Wezwanie do działania:** \"Zabezpiecz dzieła sztuki, które kochasz! Skontaktuj się z MFO Folie już dziś, aby dowiedzieć się, jak nasze folie ochronne mogą zapewnić trwałą ochronę i przedłużyć życie cennych artefaktów.  **Odwiedź naszą stronę: [adres strony internetowej]**\""
+      }
+    }
   }
 ]
