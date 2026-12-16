@@ -2127,5 +2127,27 @@
         "data": "📰 Wiadomości świat:\n• Russia and Ukraine begin largest prisoner exchange of the war\n• Trump agrees to answer questions under oath in BBC defamation lawsuit \n• Oklahoma town reels after police force quits following violent traffic stop\n• AfD premier plans office to organise 'remigration' from eastern German state\n• Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  Rosja i Ukraina zawarły największą dotychczas wymianę jeńców w trakcie trwającej wojny, co stanowi istotny krok w kierunku zmniejszenia liczby osób przetrzymywanych w niewoli.\n2.  Donald Trump zgodził się zeznawać pod przysięgą w sprawie pozwu o zniesławienie przeciwko BBC, co może wpłynąć na przebieg procesu sądowego.\n3.  W Oklahomie miasto zmaga się z kryzysem po tym, jak cała policja złożyła dymisję w związku z kontrowersyjnym zatrzymaniem, co budzi poważne obawy o bezpieczeństwo.\n4.  Dostęp do obrazu Leonarda da Vinci „Ostatniej Wieczerzy” stanie się łatwiejszy, ale jednocześnie kosztowniejszy, ze względu na planowaną restaurację i zabezpieczenia.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**\"MFO Folie - Ochrona Sztuki na Nowo\"**\n\n*   **Problem:**  Zwiększający się koszt restauracji i zabezpieczenia dzieł sztuki, takich jak „Ostatnia Wieczerza”, wymaga trwałych i skutecznych rozwiązań ochronnych.\n*   **Rozwiązanie:** MFO folie oferuje specjalne folie ochronne, które zapewniają ochronę przed uszkodzeniami, wilgocią, promieniowaniem UV i innymi czynnikami, minimalizując potrzebę kosztownych i czasochłonnych restauracji.\n*   **Wezwanie do działania:** \"Zabezpiecz dzieła sztuki, które kochasz! Skontaktuj się z MFO Folie już dziś, aby dowiedzieć się, jak nasze folie ochronne mogą zapewnić trwałą ochronę i przedłużyć życie cennych artefaktów.  **Odwiedź naszą stronę: [adres strony internetowej]**\""
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16 14:58:12",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Nie musisz być wielki, żeby zacząć, ale musisz zacząć, żeby być wielkim.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 5.8°C (odczuwalna: 2.5°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4677 PLN', 'USD': '4.1670 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Trump closes G20 summit saying Putin wants a deal, but Zelensky does not\n• G20 exposes rifts between Trump and allies on Russia\n• US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap\n• US immigration agent charged with murder over Alex Pretti shooting\n• Kagame hits back at EU over sanctions on Rwanda's new mining minister\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nNa szczycie G20 w Indonezji Donald Trump i jego sojusznicy mieli spory w sprawie Rosji, podczas gdy Putin dążył do osiągnięcia porozumienia. Nagranie G20 ujawniło pogłębione podziały między USA a innymi krajami na temat polityki wobec Rosji. W międzyczasie, amerykańscy ambasadorzy Kushner i Witkoff uczestniczyli w największym wymianie więźniów między Ukrainą a Rosją. Dodatkowo, w Rwandzie premier Kagame odrzucił sankcje nałożone przez UE na ministra górnictwa, co wskazuje na napięcia w regionie.\n\n**Okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"W obliczu globalnych napięć i kryzysów humanitarnych, takich jak wymiana więźniów i konflikty, MFO Folie może oferować niezależne, bezpieczne i szybkie rozwiązania komunikacyjne dla osób potrzebujących wsparcia. **Zarejestruj się na darmowy testowy pakiet i zobacz, jak MFO Folie może pomóc w nawiązaniu kontaktu z najbliższymi w sytuacjach kryzysowych.**\" \n\n(To wezwanie do działania jest generalne i dostosowane do tematyki nagłówków, podkreślając potrzebę bezpiecznej i szybkiej komunikacji w trudnych sytuacjach.)\n"
+      }
+    }
   }
 ]
