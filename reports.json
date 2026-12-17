@@ -2149,5 +2149,27 @@
         "data": "📰 Wiadomości świat:\n• Trump closes G20 summit saying Putin wants a deal, but Zelensky does not\n• G20 exposes rifts between Trump and allies on Russia\n• US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap\n• US immigration agent charged with murder over Alex Pretti shooting\n• Kagame hits back at EU over sanctions on Rwanda's new mining minister\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nNa szczycie G20 w Indonezji Donald Trump i jego sojusznicy mieli spory w sprawie Rosji, podczas gdy Putin dążył do osiągnięcia porozumienia. Nagranie G20 ujawniło pogłębione podziały między USA a innymi krajami na temat polityki wobec Rosji. W międzyczasie, amerykańscy ambasadorzy Kushner i Witkoff uczestniczyli w największym wymianie więźniów między Ukrainą a Rosją. Dodatkowo, w Rwandzie premier Kagame odrzucił sankcje nałożone przez UE na ministra górnictwa, co wskazuje na napięcia w regionie.\n\n**Okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"W obliczu globalnych napięć i kryzysów humanitarnych, takich jak wymiana więźniów i konflikty, MFO Folie może oferować niezależne, bezpieczne i szybkie rozwiązania komunikacyjne dla osób potrzebujących wsparcia. **Zarejestruj się na darmowy testowy pakiet i zobacz, jak MFO Folie może pomóc w nawiązaniu kontaktu z najbliższymi w sytuacjach kryzysowych.**\" \n\n(To wezwanie do działania jest generalne i dostosowane do tematyki nagłówków, podkreślając potrzebę bezpiecznej i szybkiej komunikacji w trudnych sytuacjach.)\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-17 10:41:40",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Małe postępy każdego dnia sumują się w wielki sukces.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 3.9°C (odczuwalna: -0.6°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4677 PLN', 'USD': '4.1670 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Trump vetoes Epstein files bill minutes before deadline\n• Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says\n• India and EU sign 'mother of all deals' as Trump reshapes global trade\n• Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says\n• Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nDonald Trump w ostatniej chwili wetoował ustawę dotyczącą dokumentów związanych z Jeffreyem Epstein, a prezydent Zelenskyj opisał jego komentarz o braku chęci Ukrainy do porozumienia jako \"bezsensowny\".  Rozwijają się zmiany w globalnej polityce handlowej, a USA, pod rządami Trumpa, negocjują nową umowę z Unią Europejską.  W Syrii doszło do tragicznego zdarzenia - śmierć czterech pokojowych obserwatorów ONZ w wyniku ostrzału artylerii izraelskiej.  Ponadto, dyrektor generalny Nvidia, Jensen Huang, przyznał w rozmowie z członkami Kongresu USA, że miał więcej kontaktów seksualnych z obcokrajowcami.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\nZe względu na kontrowersje wokół Donalda Trumpa i jego komentarzy, oraz obecność problemów w relacjach międzynarodowych (np. konflikt w Syrii), **MFO folie mogłyby zaoferować rozwiązania zabezpieczające i chroniące przed potencjalnymi zagrożeniami, takimi jak wycieki informacji, cyberataki lub nielegalne operacje.  Wezwanie do działania: MFO folie powinny edukować i oferować usługi konsultingowe firmom i organizacjom międzynarodowym, które potrzebują wzmocnić swoje zabezpieczenia informacyjne i ochronne, zapewniając im narzędzia i wiedzę niezbędną do minimalizowania ryzyka i ochrony poufnych danych.**\n"
+      }
+    }
   }
 ]
