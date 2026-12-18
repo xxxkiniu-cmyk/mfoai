@@ -2171,5 +2171,27 @@
         "data": "📰 Wiadomości świat:\n• Trump vetoes Epstein files bill minutes before deadline\n• Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says\n• India and EU sign 'mother of all deals' as Trump reshapes global trade\n• Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says\n• Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nDonald Trump w ostatniej chwili wetoował ustawę dotyczącą dokumentów związanych z Jeffreyem Epstein, a prezydent Zelenskyj opisał jego komentarz o braku chęci Ukrainy do porozumienia jako \"bezsensowny\".  Rozwijają się zmiany w globalnej polityce handlowej, a USA, pod rządami Trumpa, negocjują nową umowę z Unią Europejską.  W Syrii doszło do tragicznego zdarzenia - śmierć czterech pokojowych obserwatorów ONZ w wyniku ostrzału artylerii izraelskiej.  Ponadto, dyrektor generalny Nvidia, Jensen Huang, przyznał w rozmowie z członkami Kongresu USA, że miał więcej kontaktów seksualnych z obcokrajowcami.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\nZe względu na kontrowersje wokół Donalda Trumpa i jego komentarzy, oraz obecność problemów w relacjach międzynarodowych (np. konflikt w Syrii), **MFO folie mogłyby zaoferować rozwiązania zabezpieczające i chroniące przed potencjalnymi zagrożeniami, takimi jak wycieki informacji, cyberataki lub nielegalne operacje.  Wezwanie do działania: MFO folie powinny edukować i oferować usługi konsultingowe firmom i organizacjom międzynarodowym, które potrzebują wzmocnić swoje zabezpieczenia informacyjne i ochronne, zapewniając im narzędzia i wiedzę niezbędną do minimalizowania ryzyka i ochrony poufnych danych.**\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-18 10:11:10",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Nie musisz być wielki, żeby zacząć, ale musisz zacząć, żeby być wielkim.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 6.3°C (odczuwalna: 3.3°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4504 PLN', 'USD': '4.1587 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Trump says he has 'nothing to hide' after Congress overrides Epstein files veto\n• Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says\n• Ukraine strikes Russian bridge to Crimea, Moscow-installed official says\n• Luigi Mangione faces up to life in prison at Friday sentencing\n• We have never seen this many cyber-attacks. This is why they're happening\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nDonald Trump zaprzecza ukrywaniu informacji po tym, jak Kongres przejął kontrolę nad dokumentami dotyczącymi Jeffrey'ego Epsteina, sugerując, że nie ma czego się wstydzić.  Sprawa ataku w Bondi ujawnia, że dodatkowe zasoby antyterrorystyczne nie mogłyby zapobiec tragedii, a śledztwo w sprawie antysemityzmu jest w tociu. Ukraina kontynuuje działania militarne, celując w most krymski, co potwierdza przedstawiciel lokalny.  Luigi Mangione może zostać skazany na dożywocie za przestępstwo, które ma zostać rozstrzygnięte w piątek.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Wezwanie do działania:** \"Zabezpiecz swoją infrastrukturę cyfrową przed rosnącą liczbą cyberataków – MFO folie oferuje niezawodne i elastyczne rozwiązania do ochrony danych, zapewniając spokój ducha w erze cyfrowej zagrożeń. Skontaktuj się z nami już dziś, aby dowiedzieć się więcej i otrzymać bezpłatną konsultację!\" \n"
+      }
+    }
   }
 ]
