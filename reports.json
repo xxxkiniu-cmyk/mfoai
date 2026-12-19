@@ -2193,5 +2193,27 @@
         "data": "📰 Wiadomości świat:\n• Trump says he has 'nothing to hide' after Congress overrides Epstein files veto\n• Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says\n• Ukraine strikes Russian bridge to Crimea, Moscow-installed official says\n• Luigi Mangione faces up to life in prison at Friday sentencing\n• We have never seen this many cyber-attacks. This is why they're happening\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nDonald Trump zaprzecza ukrywaniu informacji po tym, jak Kongres przejął kontrolę nad dokumentami dotyczącymi Jeffrey'ego Epsteina, sugerując, że nie ma czego się wstydzić.  Sprawa ataku w Bondi ujawnia, że dodatkowe zasoby antyterrorystyczne nie mogłyby zapobiec tragedii, a śledztwo w sprawie antysemityzmu jest w tociu. Ukraina kontynuuje działania militarne, celując w most krymski, co potwierdza przedstawiciel lokalny.  Luigi Mangione może zostać skazany na dożywocie za przestępstwo, które ma zostać rozstrzygnięte w piątek.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Wezwanie do działania:** \"Zabezpiecz swoją infrastrukturę cyfrową przed rosnącą liczbą cyberataków – MFO folie oferuje niezawodne i elastyczne rozwiązania do ochrony danych, zapewniając spokój ducha w erze cyfrowej zagrożeń. Skontaktuj się z nami już dziś, aby dowiedzieć się więcej i otrzymać bezpłatną konsultację!\" \n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-19 09:44:26",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 3.0°C (odczuwalna: -0.7°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4470 PLN', 'USD': '4.1458 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n• Chinese premiere of Dune: Part Three cancelled\n• US says thousands of Somali refugees could be deported\n• Ukraine strikes Russian bridge to Crimea, Russia says\n• 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony \n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Włoski biznesmen, Luigi Mangione, został skazany na ponad 35 lat więzienia za zabójstwo dyrektora generalnego firmy medycznej.\n*   Premiera \"Dune: Część Trzecia\" w Chinach została anulowana, co wskazuje na kontynuację napięć kulturowych i politycznych.\n*   Stany Zjednoczone planują deportację tysięcy uchodźców somalijskich, co budzi kontrowersje i obawy dotyczące praw migrantów.\n*   Ukraina zaatakowała most w Krymie, który łączy półwysep z Rosją, a Rosja potwierdziła atak.\n*   Rihanna w nowym zeznaniu opisała przerażające doświadczenie, w którym \"duch wypadł jej z ciała\" i zaczęła się kręcić, podczas gdy strzelanina miała miejsce w jej domu w Los Angeles.\n\n**Okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"Zabezpiecz swoją rodzinę i dom przed nieoczekiwanymi sytuacjami! MFO Folie oferują szybką i niezawodną ochronę przed ulatniającym się powietrzem, wodą i innymi zagrożeniami. **Zamów już dziś i zapewnij spokój ducha!**  [Link do strony internetowej MFO Folie]\"\n\n**Wyjaśnienie:**  Nagłówek o strzelaninie w domu Rihanna pokazuje, jak ważne jest zabezpieczenie domu przed nieprzewidzianymi sytuacjami. MFO Folie oferuje rozwiązanie, które może pomóc w zapewnieniu bezpieczeństwa podczas takich wydarzeń.\n"
+      }
+    }
   }
 ]
