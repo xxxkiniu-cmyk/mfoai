@@ -2215,5 +2215,27 @@
         "data": "📰 Wiadomości świat:\n• Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n• Chinese premiere of Dune: Part Three cancelled\n• US says thousands of Somali refugees could be deported\n• Ukraine strikes Russian bridge to Crimea, Russia says\n• 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony \n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Włoski biznesmen, Luigi Mangione, został skazany na ponad 35 lat więzienia za zabójstwo dyrektora generalnego firmy medycznej.\n*   Premiera \"Dune: Część Trzecia\" w Chinach została anulowana, co wskazuje na kontynuację napięć kulturowych i politycznych.\n*   Stany Zjednoczone planują deportację tysięcy uchodźców somalijskich, co budzi kontrowersje i obawy dotyczące praw migrantów.\n*   Ukraina zaatakowała most w Krymie, który łączy półwysep z Rosją, a Rosja potwierdziła atak.\n*   Rihanna w nowym zeznaniu opisała przerażające doświadczenie, w którym \"duch wypadł jej z ciała\" i zaczęła się kręcić, podczas gdy strzelanina miała miejsce w jej domu w Los Angeles.\n\n**Okazja dla MFO Folie:**\n\n**Wezwanie do działania:** \"Zabezpiecz swoją rodzinę i dom przed nieoczekiwanymi sytuacjami! MFO Folie oferują szybką i niezawodną ochronę przed ulatniającym się powietrzem, wodą i innymi zagrożeniami. **Zamów już dziś i zapewnij spokój ducha!**  [Link do strony internetowej MFO Folie]\"\n\n**Wyjaśnienie:**  Nagłówek o strzelaninie w domu Rihanna pokazuje, jak ważne jest zabezpieczenie domu przed nieprzewidzianymi sytuacjami. MFO Folie oferuje rozwiązanie, które może pomóc w zapewnieniu bezpieczeństwa podczas takich wydarzeń.\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-20 09:49:18",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Nie musisz być wielki, żeby zacząć, ale musisz zacząć, żeby być wielkim.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 3.2°C (odczuwalna: 0.5°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4470 PLN', 'USD': '4.1458 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Eisenkot says government 'will not surrender' as Israel protests turn violent\n• Serbia seeks international help to investigate factory explosion \n• Australia's Home Affairs department hit in latest wave of cyber-attacks\n• Vance calls out hecklers as he's booed at conservative conference\n• Iran bans sale of GTA 6 over violence and nudity\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosyjski premier Michaił Eisenkot zaprzeczył, że rząd ustąpi, w odpowiedzi na narastające protesty w Izraelu, które przybrały charakter przemocy. Serbia zwraca się o pomoc międzynarodową w śledztwie dotyczącym eksplozji fabryki, która wywołała poważne obawy. Australia zmaga się z kolejną falą cyberataków, które dotknęły jej departament ds. spraw wewnętrznych. Podczas konferencji konserwatywnej, były senator Vance musiał odeprzeć okrzyki i gwizdy publiczności.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Sytuacja:** Cyberataki na departament spraw wewnętrznych Australii wskazują na potrzebę zwiększonej ochrony cyfrowej.\n**MFO folie:** MFO folie mogą oferować wysokiej jakości, zabezpieczone przed włamaniami folie ochronne do komputerów, laptopów i urządzeń mobilnych, chroniąc wrażliwe dane przed cyberzagrożeniami.\n**Wezwanie do działania:** \"Zabezpiecz swoje dane przed cyberatakami! Skorzystaj z naszych folii ochronnych, zaprojektowanych z myślą o najwyższym poziomie bezpieczeństwa. Sprawdź naszą ofertę i ochroń swoje urządzenia już dziś!\" (Link do strony internetowej MFO folie)"
+      }
+    }
   }
 ]
