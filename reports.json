@@ -2237,5 +2237,27 @@
         "data": "📰 Wiadomości świat:\n• Eisenkot says government 'will not surrender' as Israel protests turn violent\n• Serbia seeks international help to investigate factory explosion \n• Australia's Home Affairs department hit in latest wave of cyber-attacks\n• Vance calls out hecklers as he's booed at conservative conference\n• Iran bans sale of GTA 6 over violence and nudity\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosyjski premier Michaił Eisenkot zaprzeczył, że rząd ustąpi, w odpowiedzi na narastające protesty w Izraelu, które przybrały charakter przemocy. Serbia zwraca się o pomoc międzynarodową w śledztwie dotyczącym eksplozji fabryki, która wywołała poważne obawy. Australia zmaga się z kolejną falą cyberataków, które dotknęły jej departament ds. spraw wewnętrznych. Podczas konferencji konserwatywnej, były senator Vance musiał odeprzeć okrzyki i gwizdy publiczności.\n\n**Okazja dla MFO folie, wezwanie do działania:**\n\n**Sytuacja:** Cyberataki na departament spraw wewnętrznych Australii wskazują na potrzebę zwiększonej ochrony cyfrowej.\n**MFO folie:** MFO folie mogą oferować wysokiej jakości, zabezpieczone przed włamaniami folie ochronne do komputerów, laptopów i urządzeń mobilnych, chroniąc wrażliwe dane przed cyberzagrożeniami.\n**Wezwanie do działania:** \"Zabezpiecz swoje dane przed cyberatakami! Skorzystaj z naszych folii ochronnych, zaprojektowanych z myślą o najwyższym poziomie bezpieczeństwa. Sprawdź naszą ofertę i ochroń swoje urządzenia już dziś!\" (Link do strony internetowej MFO folie)"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-21 11:20:56",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Dyscyplina to most między celami a ich osiągnięciem.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 4.8°C (odczuwalna: 1.8°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4290 PLN', 'USD': '4.1420 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Four Seasons singer Frankie Valli dies aged 92 \n• European investigators to help Serbia establish cause of deadly explosion\n• Ukraine says strikes on Putin's Crimean Bridge halted rail traffic\n• Drug-carrying drones leave India's Punjab gripped by fear and addiction\n• Many at Stanford want to know why a  student charged with rape returned to class\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nŚwiat pogrążony jest w żałobie po śmierci Frankie Valli, wokalisty zespołu The Four Seasons, który odszedł w wieku 92 lat. W Serbii prowadzone są śledztwa w sprawie śmiertelnej eksplozji, w których zostaną włączone europejskie zespoły śledcze. Ukraina donosi o poważnych zakłóceniach w transporcie kolejowym na Krymskim Moście, wynikających z ukraińskich ataków. W Indiach, region Punjab zmaga się z problemem uzależnienia od narkotyków, a używanie dronów do przewozu narkotyków wzbudza ogromny strach.\n\n**Okazja dla MFO folie:**\n\n**Nagłówek:** Drug-carrying drones leave India's Punjab gripped by fear and addiction.\n\n**Wezwanie do działania:** \"Zabezpiecz swoje mienie przed nielegalnym transportem narkotyków! MFO folie oferują skuteczną i niezawodną ochronę przed włamaniami i niebezpiecznymi substancjami. Sprawdź naszą ofertę i zapewnij bezpieczeństwo swoim najbliższym!\" (Link do strony internetowej z ofertą folii ochronnych).\n"
+      }
+    }
   }
 ]
