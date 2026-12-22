@@ -2259,5 +2259,27 @@
         "data": "📰 Wiadomości świat:\n• Four Seasons singer Frankie Valli dies aged 92 \n• European investigators to help Serbia establish cause of deadly explosion\n• Ukraine says strikes on Putin's Crimean Bridge halted rail traffic\n• Drug-carrying drones leave India's Punjab gripped by fear and addiction\n• Many at Stanford want to know why a  student charged with rape returned to class\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nŚwiat pogrążony jest w żałobie po śmierci Frankie Valli, wokalisty zespołu The Four Seasons, który odszedł w wieku 92 lat. W Serbii prowadzone są śledztwa w sprawie śmiertelnej eksplozji, w których zostaną włączone europejskie zespoły śledcze. Ukraina donosi o poważnych zakłóceniach w transporcie kolejowym na Krymskim Moście, wynikających z ukraińskich ataków. W Indiach, region Punjab zmaga się z problemem uzależnienia od narkotyków, a używanie dronów do przewozu narkotyków wzbudza ogromny strach.\n\n**Okazja dla MFO folie:**\n\n**Nagłówek:** Drug-carrying drones leave India's Punjab gripped by fear and addiction.\n\n**Wezwanie do działania:** \"Zabezpiecz swoje mienie przed nielegalnym transportem narkotyków! MFO folie oferują skuteczną i niezawodną ochronę przed włamaniami i niebezpiecznymi substancjami. Sprawdź naszą ofertę i zapewnij bezpieczeństwo swoim najbliższym!\" (Link do strony internetowej z ofertą folii ochronnych).\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-22 10:54:33",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Dyscyplina to most między celami a ich osiągnięciem.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 5.5°C (odczuwalna: 2.8°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4316 PLN', 'USD': '4.1351 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• US Congress passes AI chip export restrictions in wake of Nvidia scandal\n• 'They want to traumatise a generation': Iranians tell of escalating torture and executions\n• Ukrainians in 'tormented city' see life upended by Russian strikes\n• India bans foreigners from joining anti-government protests\n• Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace\n\n🤖 Podsumowanie AI:\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n1.  Kongres USA wprowadził ograniczenia eksportu chippów AI, w odpowiedzi na skandal wokół Nvidia, co sygnalizuje rosnące obawy dotyczące kontroli nad technologią sztucznej inteligencji.\n2.  W Iranie dochodzi do eskalacji tortur i egzekucji, a o tym relacjonują mieszkańcy, którzy opisują traumatyczne doświadczenia.\n3.  Ukraińscy mieszkańcy cierpią na skutkach ataków rosyjskich, które zrujnowały życie w wielu miastach, w szczególności w mieście targanym wojną.\n4.  Indie wprowadziło zakaz przyjmowania obcokrajowców w protestach antyrządowych, co podnosi kwestie wolności zgromadzeń i wyrażania opinii.\n\n**Okazja dla MFO Folie i wezwanie do działania:**\n\nMFO Folie może wykorzystać te wydarzenia, szczególnie sytuację w Iranie i Ukrainie, do promocji swojej działalności humanitarnej.  **Wezwanie do działania:**  \"Pomóż nam dostarczyć pomoc humanitarną osobom najbardziej potrzebującym w Iranie i Ukrainie. Każda donacja, nawet najmniejsza, może realnie wpłynąć na życie tych, którzy tracą wszystko w wyniku konfliktu i represji.  **Odwiedź naszą stronę [link do strony MFO Folie] i przekaz twoją pomoc już dziś!**\"\n"
+      }
+    }
   }
 ]
