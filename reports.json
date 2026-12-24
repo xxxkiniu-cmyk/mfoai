@@ -2303,5 +2303,27 @@
         "data": "📰 Wiadomości świat:\n• Trump confirms deal to sell historic property near White House to his library foundation\n• No immediate plan for further military action in Iran, says Trump after Eisenkot meeting\n• Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire \n• Serbia's student movement finally agrees choice for PM two months after ousting Vučić\n• An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nDonald Trump finalizuje sprzedaż historycznej nieruchomości obok Białego Domu swojej fundacji bibliotecznej. Prezydent Trump po spotkaniu z byłym dowódcą izraelskiej armii zapowiedział brak planów na dalsze działania wojskowe w Iranie. Rosyjskie bombardowanie zabiło co najmniej 10 osób w Ukrainie tuż przed planowanym zawiązaniem rozejmiem na święta Bożego Narodzenia. Serbia po dwóch miesiącach poszukiwań, wybrała nowego premiera, kończąc spór polityczny. W Amazonii odkryto wcześniej nieznany dla świata lud, co rodzi pytania o przyszłe działania i ochronę ich kultury i terytorium.\n\n**Okazja dla MFO folie: Wezwanie do działania**\n\nMFO folie może wykorzystać ten artykuł o odkryciu niekontaktowanej grupy w Amazonii, aby zainicjować kampanię edukacyjną i fundraisingową. **Wezwanie do działania:** „Pomóż nam chronić nieznany świat! MFO folie wspiera badania i działania na rzecz ochrony praw i kultury niekontaktowanych plemion w Amazonii. Przekaż swój dar i stań się częścią tej ważnej misji!”  Można połączyć to z kampanią informacyjną o zagrożeniach dla Amazonii, takich jak wylesianie i wpływy zewnętrznych korporacji.\n"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-24 11:03:10",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Skup się na procesie, a wyniki przyjdą same.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 5.9°C (odczuwalna: 2.2°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4388 PLN', 'USD': '4.1542 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Ukraine and European allies call for 48-hour truce to be extended\n• US and China agree to extend trade truce by six months\n• Musk's SpaceX says it restricted Starlink in Ukraine over drone use\n• Severe weather sweeps across US on busiest travel day before Christmas\n• 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover\n\n🤖 Podsumowanie AI:\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nW Ukrainie i wśród jej sojuszników domaga się przedłużenia 48-godzinnego zawieszenia broni, w nadziei na przerwanie walk i umożliwienie humanitarnej pomocy. Stany Zjednoczone i Chiny osiągnęły porozumienie w sprawie przedłużenia zawieszenia napięć w handlu o sześć miesięcy. SpaceX, należąca do Elona Muska, ograniczyła działanie Starlink w Ukrainie, co ma związek z wykorzystaniem tej technologii do prowadzenia dronów. W Stanach Zjednoczonych ogarnia burzę śnieg i deszcz, która utrudnia podróże przed świętami Bożego Narodzenia.\n\n**Okazja dla MFO folie i wezwanie do działania:**\n\n**Okazja:** MFO folie mogą być wykorzystane do produkcji lekkich i wodoodpornych namiotów i schronów, które są niezbędne dla osób podróżujących i aktywistów, szczególnie w trudnych warunkach pogodowych, jak te występujące w USA.  Ponieważ \"Mass urinal\" (masowe toalety) w Sydney pozostawiają po sobie ogromne ilości śmieci, MFO folie mogłyby być wykorzystane do budowy tymczasowych, higienicznych toalet w miejscach turystycznych, redukując problem zanieczyszczenia środowiska.\n\n**Wezwanie do działania:** \"Potrzebujesz bezpiecznego i dyskretnego schronienia podczas podróży? Wybierz MFO folie – lekkie, wodoodporne i ekologiczne! Zamów już dziś i zapewnij sobie komfort i bezpieczeństwo w każdych warunkach.\"\n"
+      }
+    }
   }
 ]
