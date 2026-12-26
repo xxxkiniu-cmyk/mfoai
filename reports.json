@@ -2347,5 +2347,27 @@
         "data": "📰 Wiadomości świat:\n• Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds\n• 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\n• Christmas Eve storms bring flight chaos and flood warnings to US\n• At least 19 people killed in suicide bombing at Pakistan funeral\n• Demand for cash jumps in Canada after cyber-attack warning\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\n*   Papież Franciszek modli się o \"pokój na Święta\" w kontekście trwającego zawieszenia broni między Ukrainą a Rosją.\n*   W pobliżu linii frontu w Ukrainie, w okolicznościach wciąż trwającej wojny, bliscy Świąt Bożego Narodzenia doświadczają niepokoju.\n*   W Stanach Zjednoczonych burze na Wigilię powodują chaos na lotniskach i ostrzeżenia przed powodzią.\n*   W Pakistanie dojdło do zamachu, w wyniku którego zginęło co najmniej 19 osób podczas pogrzebu.\n*   W Kanadzie obserwuje się wzrost zapotrzebowania na gotówkę po ostrzeżeniu o cyberatakach.\n\n**Możliwa okazja dla MFO folie i wezwanie do działania:**\n\n**Okazja:**  W kontekście wzrostu zapotrzebowania na gotówkę w Kanadzie po ostrzeżeniu o cyberatakach, MFO folie może zaoferować *bezpieczne i niezawodne rozwiązania finansowe*, takie jak karty prepaid lub usługi płatności mobilnych, które pomogą Kanadyjczykom zabezpieczyć swoje pieniądze i uniknąć potencjalnych strat finansowych w wyniku cyberprzestępczości.\n\n**Wezwanie do działania:** \"Zabezpiecz swoje finanse przed cyberatakami!  Odkryj bezpieczne i wygodne rozwiązania płatności oferowane przez MFO folie.  Sprawdź ofertę i zacznij budować swoją odporność finansową już dziś: [link do strony MFO folie]\""
       }
     }
+  },
+  {
+    "timestamp": "2026-12-26 10:43:38",
+    "agents": {
+      "motivator": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'model': 'fallback-quote-engine', 'fallback_used': True, 'latency': '0.01s', 'response': 'Nie musisz być wielki, żeby zacząć, ale musisz zacząć, żeby być wielkim.'}",
+        "fallback_used": true
+      },
+      "weather": {
+        "status": "SUCCESS",
+        "data": "Temp: 7.0°C (odczuwalna: 4.4°C) | Opady: 0.0 mm"
+      },
+      "finance": {
+        "status": "SUCCESS",
+        "data": "{'ok': True, 'EUR': '4.4388 PLN', 'USD': '4.1542 PLN'}"
+      },
+      "news": {
+        "status": "SUCCESS",
+        "data": "📰 Wiadomości świat:\n• Russia resumes strikes across Ukraine after ceasefire ends\n• Boko Haram kills 56 Chad soldiers near Niger border, army says\n• Japan's defence minister admits failures over soldier's death\n• US storms leave thousands without power and travel disrupted on Christmas Day\n• As Bangladesh's ousted leader says she'll return any minute, people fear violence\n\n🤖 Podsumowanie AI:\n\n\nOto podsumowanie trendów z nagłówków BBC w 4 zdaniach:\n\nRosja wznowiła ataki na Ukrainę po zakończeniu zawieszenia broni, co budzi obawy o dalszą destabilizację regionu. W pobliżu granicy z Nigerem Boko Haram doprowadził do śmierci 56 czadzkich żołnierzy, co pogarsza sytuację bezpieczeństwa w Afryce Zachodniej.  Japoński minister obrony przyznał błędy w związku ze śmiercią żołnierza, co rodzi pytania o odpowiedzialność i standardy bezpieczeństwa.  W Bangladeszu, po zapowiedzi powrotu uskonatelonego przywódcy, rosną obawy o ewentualne przemoc i chaos.\n\n**Możliwa okazja dla MFO (Międzynarodowego Funduszu Działalności Humanitarnej) i wezwanie do działania:**\n\n**Sytuacja w Bangladeszu, z rosnącymi obawami przed przemocą po powrocie uskonatelonego przywódcy, wymaga szybkiej interwencji humanitarnej.** MFO mogłoby uruchomić fundusz na zapewnienie pomocy dla potencjalnych uchodźców, wsparcie organizacji humanitarnych pracujących na miejscu oraz monitorowanie sytuacji, aby zapobiec eskalacji konfliktu i chronić najbardziej narażone grupy. **Wezwanie do działania:** *„Pomóż MFO w zapewnieniu bezpieczeństwa i pomocy humanitarnej dla ludności Bangladeszu w obliczu rosnących napięć. Przekaż darowiznę na stronie [link do strony MFO] i stań się częścią rozwiązania.”*\n"
+      }
+    }
   }
 ]
